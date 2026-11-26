@@ -1,0 +1,14 @@
+[project]
+name = "langchain-fundamentals"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "dotenv>=0.9.9",
+    "langchain>=1.5.2",
+    "langchain-google-genai>=4.5.3",
+    "langchain-openrouter>=0.3.0",
+    "openrouter>=1.3.211",
+    "python-dotenv>=1.2.4",
+]
